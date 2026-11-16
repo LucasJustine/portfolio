@@ -28,6 +28,10 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
                 tag: 'course',
             },
             {
+                name: 'C#',
+                tag: 'learning',
+            },
+            {
                 name: 'C',
                 tag: 'course',
             },
@@ -44,7 +48,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
         skills: [
             {
                 name: 'Angular',
-                tag: 'selfTaught',
+                tag: 'learning',
                 featured: true,
             },
             {
@@ -78,7 +82,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
             },
             {
                 name: 'Spring Boot',
-                tag: 'selfTaught',
+                tag: 'learning',
+            },
+            {
+                name: '.NET',
+                tag: 'learning',
             },
             {
                 name: 'WebSocket',
@@ -89,7 +97,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
                 tag: 'course',
             },
             {
-                name: 'JWT & OAuth 2.0',
+                name: 'JWT & OIDC',
                 tag: 'selfTaught',
             },
 

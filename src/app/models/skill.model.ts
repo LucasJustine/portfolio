@@ -1,6 +1,6 @@
 import { TechName } from '../lib/tech-registry';
 
-export type SkillUsageTag = 'daily' | 'course' | 'selfTaught' | 'work';
+export type SkillUsageTag = 'daily' | 'course' | 'selfTaught' | 'learning' | 'work';
 
 export interface Skill {
     name: TechName | string;

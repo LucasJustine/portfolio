@@ -102,8 +102,13 @@
             },
             "kickoff": {
                 "title": "Kickoff Matchup",
-                "details": "A platform in development for organizing matches between amateur football teams. The authentication foundation is in place.",
-                "body": "Kickoff Matchup is a platform in development for organizing matches between amateur football teams. The authentication foundation is in place. The back end is made up of Spring Boot microservices: a gateway acting as a BFF, a JWT authentication service, and an email service that consumes messages from RabbitMQ. Match organization between teams is the next step."
+                "details": "Private, unfinished platform to organize matches between amateur football teams, with an Angular front end.",
+                "body": "Kickoff Matchup is a platform to organize matches between amateur football teams. It is still in development and the repository is private. Its authentication is based on my Spring Auth Platform project (gateway, JWT service and RabbitMQ email service), and the front end is built with Angular."
+            },
+            "springAuth": {
+                "title": "Spring Auth Platform",
+                "details": "Spring Boot microservices project to experiment with authentication, with emails sent asynchronously through RabbitMQ.",
+                "body": "Spring Auth Platform is a test project for authentication in a Spring Boot microservices architecture. A gateway acting as a BFF, a JWT authentication service, and an email service that consumes messages from RabbitMQ so that emails are sent asynchronously."
             }
         }
     },
@@ -127,6 +132,7 @@
             "daily": "Daily",
             "course": "Coursework",
             "selfTaught": "Self-taught",
+            "learning": "Learning",
             "work": "Professional"
         },
         "categories": {
