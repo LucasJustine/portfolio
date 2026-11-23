@@ -146,10 +146,10 @@
                 "details": "Programme Java qui affiche un fichier JSON de façon lisible, en interface graphique ou en console.",
                 "body": "Inspecteur de JSON en Java. Lancé sans argument, il ouvre une fenêtre graphique ; avec une URL en argument, il affiche le JSON formaté dans la console. Les couleurs et la taille de la fenêtre se règlent dans un fichier de configuration."
             },
-            "kickoff": {
-                "title": "Kickoff Matchup",
-                "details": "Plateforme privée et inachevée pour organiser des matchs entre équipes de football amateur, avec un front en Angular.",
-                "body": "Kickoff Matchup est une plateforme pour organiser des matchs entre équipes de football amateur. Elle est encore en développement et son dépôt est privé. Son authentification repose sur mon projet Spring Auth Platform (passerelle, service JWT et service d’e-mails RabbitMQ), et le front est développé avec Angular."
+            "learnCSharp": {
+                "title": "Apprentissage du C#",
+                "details": "Collection en cours de mini-projets pour apprendre le C# : gestionnaire de tâches en console, jeu en console, scène 3D et application .NET MAUI.",
+                "body": "Dépôt de petits projets que je réalise pour apprendre le C#. Il commence par un gestionnaire de tâches en console sauvegardé en JSON et un jeu Snake en console. À venir : une scène 3D avec caméra libre et un cube, puis une application Windows et Android avec .NET MAUI."
             },
             "springAuth": {
                 "title": "Spring Auth Platform",

@@ -8,6 +8,6 @@ export const PROJECTS: Project[] = [
     { id: 'trains', date: '2025-01', stack: ['Java', 'REST', 'Tomcat', 'SQLite'], repo: 'https://github.com/LucasJustine/SYIW_24_25' },
     { id: 'ihm', date: '2022-12', stack: ['Java'], repo: 'https://github.com/LucasJustine/IHM' },
     { id: 'jsonInspector', date: '2023-02', stack: ['Java'], repo: 'https://github.com/LucasJustine/JSON_Inspector' },
-    { id: 'kickoff', date: '2026-11', stack: ['Spring Boot', 'Angular', 'Redis', 'MySQL', 'RabbitMQ', 'Nginx', 'REST', 'JWT & OIDC'] },
+    { id: 'learnCSharp', date: '2026-11', stack: ['C#', '.NET'], repo: 'https://github.com/LucasJustine/learn-c-sharp' },
     { id: 'springAuth', date: '2026-11', stack: ['Spring Boot', 'RabbitMQ', 'REST', 'JWT & OIDC'], repo: 'https://github.com/LucasJustine/spring-auth-platform' },
 ];
