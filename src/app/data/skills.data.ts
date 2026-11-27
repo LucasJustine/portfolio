@@ -49,11 +49,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
             {
                 name: 'Angular',
                 tag: 'learning',
-                featured: true,
             },
             {
                 name: 'Vue.js',
                 tag: 'selfTaught',
+                featured: true,
             },
             {
                 name: 'Livewire',
