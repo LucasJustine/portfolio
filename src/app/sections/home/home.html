@@ -21,6 +21,18 @@
     </ul>
 </section>
 
+<section id="projets" class="scroll-mt-8 border-t border-border py-12 sm:py-16" aria-labelledby="featured-title">
+    <h2 id="featured-title" class="mb-6 text-[clamp(1.5rem,3vw,2rem)] leading-[1.1] font-bold tracking-tight">
+        {{ 'home.featured.title' | translate }}
+    </h2>
+    <div class="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        @for (project of featured; track project.id) {
+        <app-project-card [project]="project" link="/projects" />
+        }
+    </div>
+    <app-button routerLink="/projects" variant="secondary">{{ 'home.featured.all' | translate }}</app-button>
+</section>
+
 <section id="a-propos" class="scroll-mt-8 border-t border-border py-12 sm:py-16" aria-labelledby="about-title">
     <h2 id="about-title" class="mb-4 text-[clamp(1.5rem,3vw,2rem)] leading-[1.1] font-bold tracking-tight">
         {{ 'home.about.title' | translate }}

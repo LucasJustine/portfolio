@@ -42,6 +42,10 @@
             "email": "Send me an email"
         },
         "ctaCv": "Download my résumé",
+        "featured": {
+            "title": "Featured projects",
+            "all": "See all projects"
+        },
         "education": {
             "title": "Education",
             "items": {
@@ -67,12 +71,12 @@
         "items": {
             "aca": {
                 "title": "Airfield pavement applications",
-                "details": "ACA is an application dedicated to the management and calculation of airfield pavements",
-                "body": "Redesign of the application during my work-study placement at STAC. The application is developed with Laravel"
+                "details": "ACA is an application dedicated to the management and calculation of airfield pavements.",
+                "body": "Redesign of the application during my work-study placement at STAC. The application is developed with Laravel."
             },
             "booking": {
                 "title": "Room booking",
-                "details": "Room booking with a shared calendar",
+                "details": "Room booking with a shared calendar.",
                 "body": "Room booking with a shared calendar. Conflicts are detected before confirmation and a reminder is sent by email."
             },
             "portfolio": {
@@ -83,7 +87,7 @@
             "parcoursup": {
                 "title": "Parcoursup app",
                 "details": "Android app to browse Parcoursup programs, with 2024 statistics, favorites and an interactive map.",
-                "body": "Modern Android app written in Kotlin to browse Parcoursup programs. It offers search with a field filter, detailed 2024 statistics (admission rate, gender and baccalaureate breakdown, honors), a map of institutions and favorites stored locally"
+                "body": "Modern Android app written in Kotlin to browse Parcoursup programs. It offers search with a field filter, detailed 2024 statistics (admission rate, gender and baccalaureate breakdown, honors), a map of institutions and favorites stored locally."
             },
             "trains": {
                 "title": "Train booking",
@@ -114,19 +118,20 @@
     },
     "skills": {
         "badge": "Skills & Expertise",
-        "title": "Tech Stack & Know-how",
+        "title": "Skills",
         "subtitle": "The languages, frameworks and tools I’ve used in class, at work and on my own projects.",
         "filterAll": "All categories",
         "filterLabel": "Filter by category",
         "searchPlaceholder": "Search a technology, tag...",
         "clearSearch": "Clear search",
         "skillsCount": "skills",
+        "featured": "Highlighted skill",
         "showMore": "Show more",
         "showLess": "Show less",
         "empty": {
             "title": "No skills found",
-            "description": "No technology matches your current filters.",
-            "reset": "Reset filters"
+            "description": "No technology matches your search.",
+            "reset": "Clear search"
         },
         "tags": {
             "daily": "Daily",

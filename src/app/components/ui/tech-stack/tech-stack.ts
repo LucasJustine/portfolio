@@ -17,7 +17,8 @@ const MAX_VISIBLE = 3;
       }
       @if (hidden().length) {
         <li class="shrink-0 text-[13px] font-medium text-muted" [attr.title]="hidden().join(', ')">
-          +{{ hidden().length }}
+          <span aria-hidden="true">+{{ hidden().length }}</span>
+          <span class="sr-only">{{ hidden().join(', ') }}</span>
         </li>
       }
     </ul>

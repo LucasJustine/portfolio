@@ -1,13 +1,13 @@
 import { Component, DestroyRef, DOCUMENT, ElementRef, effect, inject, signal, viewChild } from '@angular/core';
+import { NgTemplateOutlet } from '@angular/common';
 import { IsActiveMatchOptions, RouterLink, RouterLinkActive } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
-import { Locale, LocalService, Theme } from '../../services/local.service';
-import { SegmentedViewComponent, SegmentOption } from '../ui/segmented-view/segmented-view';
+import { LocalService } from '../../services/local.service';
 
 @Component({
     selector: 'app-header',
     templateUrl: './header.html',
-    imports: [TranslatePipe, SegmentedViewComponent, RouterLink, RouterLinkActive],
+    imports: [TranslatePipe, NgTemplateOutlet, RouterLink, RouterLinkActive],
     styles: `
     dialog {
       transform: translateX(100%);
@@ -46,14 +46,13 @@ export class HeaderComponent {
         { label: 'header.contact', route: '/', fragment: 'contact' },
     ];
 
-    readonly localeOptions: readonly SegmentOption<Locale>[] = [
-        { value: 'fr', label: 'FR' },
-        { value: 'en', label: 'EN' },
-    ];
-    readonly themeOptions: readonly SegmentOption<Theme>[] = [
-        { value: 'light', label: 'header.lightTheme' },
-        { value: 'dark', label: 'header.darkTheme' },
-    ];
+    toggleLocale(): void {
+        this.localService.changeLocale(this.localService.currentLocale() === 'fr' ? 'en' : 'fr');
+    }
+
+    toggleTheme(): void {
+        this.localService.changeTheme(this.localService.currentTheme() === 'dark' ? 'light' : 'dark');
+    }
 
     constructor() {
         effect(() => {

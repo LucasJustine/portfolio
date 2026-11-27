@@ -2,8 +2,6 @@
   <div class="mx-auto flex min-h-screen w-[min(1180px,calc(100%-3rem))] flex-col max-sm:w-[calc(100%-2rem)]">
     <app-header></app-header>
     <main class="flex-1">
-        <app-breadcrumb [items]="breadcrumb.items()" />
-
         <router-outlet />
     </main>
     <app-footer />

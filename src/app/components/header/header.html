@@ -4,7 +4,7 @@
         routerLink="/"
         class="shrink-0 text-sm font-bold text-foreground no-underline transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
         [attr.aria-label]="'header.homeLabel' | translate"
-    >Portfolio</a>
+    >Lucas Justine</a>
 
     <div class="flex items-center gap-4">
 
@@ -24,19 +24,9 @@
             }
         </nav>
 
-        <div class="hidden items-center gap-3 min-[720px]:flex">
-            <app-segmented-view
-                [options]="localeOptions"
-                [value]="localService.currentLocale()"
-                [ariaLabel]="'header.localeLabel' | translate"
-                (valueChange)="localService.changeLocale($event)"
-            />
-            <app-segmented-view
-                [options]="themeOptions"
-                [value]="localService.currentTheme()"
-                [ariaLabel]="'header.themeLabel' | translate"
-                (valueChange)="localService.changeTheme($event)"
-            />
+        <div class="hidden items-center gap-4 min-[720px]:flex">
+            <span class="h-4 w-px bg-border" aria-hidden="true"></span>
+            <ng-container *ngTemplateOutlet="controls" />
         </div>
 
         <button
@@ -92,19 +82,36 @@
             </nav>
 
             <div class="mt-auto flex items-center justify-between gap-3 py-6">
-                <app-segmented-view
-                    [options]="localeOptions"
-                    [value]="localService.currentLocale()"
-                    [ariaLabel]="'header.localeLabel' | translate"
-                    (valueChange)="localService.changeLocale($event)"
-                />
-                <app-segmented-view
-                    [options]="themeOptions"
-                    [value]="localService.currentTheme()"
-                    [ariaLabel]="'header.themeLabel' | translate"
-                    (valueChange)="localService.changeTheme($event)"
-                />
+                <ng-container *ngTemplateOutlet="controls" />
             </div>
         </div>
     </dialog>
+
+    <ng-template #controls>
+        <button
+            type="button"
+            class="flex h-11 cursor-pointer items-center text-sm font-medium text-muted transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            [attr.aria-label]="'header.localeLabel' | translate"
+            (click)="toggleLocale()"
+        ><span [attr.lang]="localService.currentLocale() === 'fr' ? 'en' : 'fr'">{{ localService.currentLocale() === 'fr' ? 'EN' : 'FR' }}</span></button>
+
+        <button
+            type="button"
+            class="-mr-2 flex size-11 cursor-pointer items-center justify-center text-muted transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-primary"
+            [attr.aria-label]="'header.themeLabel' | translate"
+            [attr.aria-pressed]="localService.currentTheme() === 'dark'"
+            (click)="toggleTheme()"
+        >
+            @if (localService.currentTheme() === 'dark') {
+            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+            } @else {
+            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            }
+        </button>
+    </ng-template>
 </header>

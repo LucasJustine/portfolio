@@ -42,8 +42,12 @@
             "email": "M’envoyer un e-mail"
         },
         "ctaCv": "Télécharger mon CV",
+        "featured": {
+            "title": "Projets à la une",
+            "all": "Voir tous les projets"
+        },
         "education": {
-            "title": "Parcours scolaire",
+            "title": "Parcours",
             "items": {
                 "ensiie": {
                     "title": "Diplôme d’ingénieur en informatique",
@@ -60,19 +64,20 @@
     },
     "skills": {
         "badge": "Compétences & Expertise",
-        "title": "Stack Technique & Savoir-faire",
+        "title": "Compétences",
         "subtitle": "Les langages, frameworks et outils que j’ai utilisés en cours, en entreprise ou sur mes projets perso.",
         "filterAll": "Toutes les catégories",
         "filterLabel": "Filtrer par catégorie",
         "searchPlaceholder": "Rechercher une technologie, un tag...",
         "clearSearch": "Effacer la recherche",
         "skillsCount": "compétences",
+        "featured": "Compétence mise en avant",
         "showMore": "Afficher plus",
         "showLess": "Afficher moins",
         "empty": {
             "title": "Aucune compétence trouvée",
-            "description": "Aucune technologie ne correspond à vos filtres actuels.",
-            "reset": "Réinitialiser les filtres"
+            "description": "Aucune technologie ne correspond à votre recherche.",
+            "reset": "Effacer la recherche"
         },
         "tags": {
             "daily": "Au quotidien",
@@ -112,24 +117,24 @@
         "demo": "Voir le projet",
         "items": {
             "aca": {
-                "title": "Applications des chaussées aéronautiques",
-                "details": "ACA est une application dédiée à la gestion et au calcul des chaussées aéronautiques",
-                "body": "Refonte de l'application lors de mon alternance au STAC. L'application est développée en Laravel"
+                "title": "Application des chaussées aéronautiques",
+                "details": "ACA est une application dédiée à la gestion et au calcul des chaussées aéronautiques.",
+                "body": "Refonte de l'application lors de mon alternance au STAC. L'application est développée en Laravel."
             },
             "booking": {
-                "details": "Réservation de salles avec un calendrier partagé",
+                "details": "Réservation de salles avec un calendrier partagé.",
                 "title": "Réservation de salles",
                 "body": "Réservation de salles avec un calendrier partagé. Les conflits sont détectés avant validation et un rappel est envoyé par e-mail."
             },
             "portfolio": {
-                "details": "Portfolio en angular et Tailwind CSS",
+                "details": "Portfolio en Angular et Tailwind CSS.",
                 "title": "Portfolio",
-                "body": "Site sur lequel vous vous trouvez actuellement, développé en Angular et Tailwind CSS"
+                "body": "Site sur lequel vous vous trouvez actuellement, développé en Angular et Tailwind CSS."
             },
             "parcoursup": {
                 "title": "Application Parcoursup",
                 "details": "Application Android pour consulter les formations Parcoursup, avec statistiques 2024, favoris et carte interactive.",
-                "body": "Application Android moderne développée en Kotlin pour parcourir les formations Parcoursup. Elle propose une recherche avec filtre par filière, des statistiques 2024 détaillées (taux d’accès, répartition par genre et par bac, mentions), une carte des établissements et des favoris sauvegardés en local"
+                "body": "Application Android moderne développée en Kotlin pour parcourir les formations Parcoursup. Elle propose une recherche avec filtre par filière, des statistiques 2024 détaillées (taux d’accès, répartition par genre et par bac, mentions), une carte des établissements et des favoris sauvegardés en local."
             },
             "trains": {
                 "title": "Réservation de trains",
